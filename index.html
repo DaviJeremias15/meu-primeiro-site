@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeremias Production</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#050816;
+    overflow:hidden;
+    color:white;
+}
+
+.background{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:radial-gradient(circle,#0d1b3d,#02040a);
+}
+
+.panel{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:360px;
+    background:rgba(10,15,35,0.95);
+    border:2px solid #00eeff;
+    border-radius:20px;
+    box-shadow:0 0 25px #00eeff;
+    overflow:hidden;
+}
+
+.header{
+    background:#00eeff;
+    padding:15px;
+    text-align:center;
+    color:black;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.tabs{
+    display:flex;
+    background:#091224;
+}
+
+.tab{
+    flex:1;
+    padding:12px;
+    text-align:center;
+    cursor:pointer;
+    transition:0.3s;
+    border-bottom:2px solid transparent;
+}
+
+.tab:hover{
+    background:#102040;
+    border-bottom:2px solid #00eeff;
+}
+
+.content{
+    padding:20px;
+}
+
+.option{
+    margin-bottom:18px;
+}
+
+.option label{
+    display:block;
+    margin-bottom:6px;
+    font-size:15px;
+}
+
+.slider{
+    width:100%;
+}
+
+.switch{
+    position:relative;
+    display:inline-block;
+    width:52px;
+    height:28px;
+}
+
+.switch input{
+    display:none;
+}
+
+.sliderbtn{
+    position:absolute;
+    cursor:pointer;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    background:#555;
+    transition:.4s;
+    border-radius:30px;
+}
+
+.sliderbtn:before{
+    position:absolute;
+    content:"";
+    height:22px;
+    width:22px;
+    left:3px;
+    bottom:3px;
+    background:white;
+    transition:.4s;
+    border-radius:50%;
+}
+
+input:checked + .sliderbtn{
+    background:#00eeff;
+    box-shadow:0 0 10px #00eeff;
+}
+
+input:checked + .sliderbtn:before{
+    transform:translateX(24px);
+}
+
+.footer{
+    text-align:center;
+    padding:10px;
+    font-size:13px;
+    color:#00eeff;
+}
+
+.glow{
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{ box-shadow:0 0 10px #00eeff; }
+    to{ box-shadow:0 0 30px #00eeff; }
+}
+
+.warning{
+    margin-top:15px;
+    padding:10px;
+    background:#111827;
+    border:1px solid #00eeff;
+    border-radius:10px;
+    font-size:12px;
+    color:#9befff;
+}
+</style>
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="panel glow">
+    <div class="header">JEREMIAS PRODUCTION</div>
+
+    <div class="tabs">
+        <div class="tab">AIMBOT</div>
+        <div class="tab">ESP</div>
+        <div class="tab">MISC</div>
+        <div class="tab">CONFIG</div>
+    </div>
+
+    <div class="content">
+
+        <div class="option">
+            <label>Aimbot Power</label>
+            <input type="range" min="0" max="100" value="75" class="slider">
+        </div>
+
+        <div class="option">
+            <label>AimFov</label>
+            <input type="range" min="0" max="100" value="60" class="slider">
+        </div>
+
+        <div class="option">
+            <label>NoRecoil</label>
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="sliderbtn"></span>
+            </label>
+        </div>
+
+        <div class="option">
+            <label>AimLock</label>
+            <label class="switch">
+                <input type="checkbox">
+                <span class="sliderbtn"></span>
+            </label>
+        </div>
+
+        <div class="option">
+            <label>ESP Visual</label>
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="sliderbtn"></span>
+            </label>
+        </div>
+
+        <div class="option">
+            <label>FPS Boost</label>
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="sliderbtn"></span>
+            </label>
+        </div>
+
+        <div class="option">
+            <label>Crosshair Neon</label>
+            <label class="switch">
+                <input type="checkbox">
+                <span class="sliderbtn"></span>
+            </label>
+        </div>
+
+        <div class="warning">
+            Este código é apenas um painel visual fictício em HTML/CSS/JS para estudo de interface futurista.
+        </div>
+
+    </div>
+
+    <div class="footer">Jeremias © 2026</div>
+</div>
+
+</body>
+</html>
